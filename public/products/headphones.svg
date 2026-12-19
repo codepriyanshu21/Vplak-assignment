@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 160" fill="none">
+  <defs>
+    <linearGradient id="earcups" x1="24" y1="52" x2="155" y2="139" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#394B65"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+  <path d="M38 85V69a52 52 0 0 1 104 0v16" stroke="#26364D" stroke-linecap="round" stroke-width="16"/>
+  <path d="M44 76v35m92-35v35" stroke="#8794A5" stroke-linecap="round" stroke-width="5"/>
+  <rect x="20" y="72" width="40" height="67" rx="17" fill="url(#earcups)"/>
+  <rect x="120" y="72" width="40" height="67" rx="17" fill="url(#earcups)"/>
+  <rect x="27" y="80" width="26" height="51" rx="12" fill="#0F172A"/>
+  <rect x="127" y="80" width="26" height="51" rx="12" fill="#0F172A"/>
+</svg>
